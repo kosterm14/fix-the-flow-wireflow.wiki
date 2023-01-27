@@ -1,7 +1,7 @@
 ## Test 1
 Ik heb mijn interactie getest met twee klasgenoten en hier kwamen [deze](https://github.com/kosterm14/fix-the-flow-wireflow/issues) issues uit. Deze zijn echter meer gebaseerd op de dingen die ik mis in mijn website en niet per se op de interactie zelf en/of de wireflow.
 
-Wel werd aangegeven dat de wireflow duidelijk aangaf wat de interactie was. Maar ik heb nu na het uitvoeren van de test een idee dat het misschien niet door de duidelijke tekening kwam maar door de tekst die erbij stond.
+Wel werd aangegeven dat de wireflow duidelijk aangaf wat de interactie was. Maar ik heb nu na het uitvoeren van de test een idee dat het misschien niet door de duidelijke tekening kwam maar door de tekst die erbij stond. Wel was er soms onduidelijkheid dat je op dezelfde pagina blijft. Je scrollt omlaag na het klikken van de knop, je gaat niet naar een nieuwe pagina.
 
 ## Test 2
 In een andere test kwam ik na het testen met twee andere klasgenoten op [deze](https://github.com/kosterm14/fix-the-flow-interactive-website/issues) issues. Deze issues gaan wat meer over de interactie zelf. 
