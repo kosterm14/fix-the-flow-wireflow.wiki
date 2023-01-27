@@ -1,0 +1,1 @@
+Ik heb mijn interactie getest met klasgenoten en hier kwamen [deze](https://github.com/kosterm14/fix-the-flow-wireflow/issues) issues uit. Deze zijn echter meer gebaseerd op de dingen die ik mis in mijn website en niet per se op de interactie zelf en/of de wireflow.
