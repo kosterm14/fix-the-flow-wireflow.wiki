@@ -10,7 +10,7 @@ In een andere test kwam ik na het testen met twee andere klasgenoten op [deze](h
 In deze tweede test hebben ze bijvoorbeeld dingen gezegd als dat de button niet op een button leek of dat ik feedforward toe moest voegen zodat de gebruiker kon zien waar hij naartoe ging voor het daadwerkelijk klikken van de knop.
 
 ## Hoe kan ik dit oplossen
--Niet duidelijk dat de button klikbaar is:
+* Niet duidelijk dat de button klikbaar is:
 Ik kan het eerste probleem oplossen door bijvoorbeeld een :hover op de knop te zetten om duidelijker te maken dat het klikbaar is.
--Feedforward
+* Feedforward
 Misschien terwijl het hovered kan ik de onzichtbare elementen met opacity:50% ofzo laten zien zodat je al een idee krijgt van weet wat er gaat komen.
