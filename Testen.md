@@ -11,6 +11,8 @@ In deze tweede test hebben ze bijvoorbeeld dingen gezegd als dat de button niet 
 
 ## Hoe kan ik dit oplossen
 * Niet duidelijk dat de button klikbaar is:
+
 Ik kan het eerste probleem oplossen door bijvoorbeeld een :hover op de knop te zetten om duidelijker te maken dat het klikbaar is.
 * Feedforward
+
 Misschien terwijl het hovered kan ik de onzichtbare elementen met opacity:50% ofzo laten zien zodat je al een idee krijgt van weet wat er gaat komen.
